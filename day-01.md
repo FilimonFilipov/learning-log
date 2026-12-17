@@ -1,0 +1,1 @@
+Установила Python, Git, VS Code.
